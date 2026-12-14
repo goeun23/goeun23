@@ -20,49 +20,49 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Markdown                 21 hrs 6 mins       ████████████░░░░░░░░░░░░░   46.62 % 
-TypeScript               17 hrs 5 mins       █████████░░░░░░░░░░░░░░░░   37.73 % 
-Other                    2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
-Python                   1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
-JavaScript               46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
+Markdown                 20 hrs 50 mins      ████████████░░░░░░░░░░░░░   46.44 % 
+TypeScript               17 hrs 5 mins       ██████████░░░░░░░░░░░░░░░   38.08 % 
+Other                    2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.44 % 
+Python                   1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+JavaScript               46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 
 🔥 Editors: 
-Claude Code              38 hrs 15 mins      █████████████████████░░░░   84.49 % 
-Obsidian                 7 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+Claude Code              37 hrs 51 mins      █████████████████████░░░░   84.37 % 
+Obsidian                 7 hrs               ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
 
 🐱‍💻 Projects: 
-kdata-web                23 hrs 6 mins       █████████████░░░░░░░░░░░░   51.05 % 
-brain                    18 hrs 6 mins       ██████████░░░░░░░░░░░░░░░   39.98 % 
-goeun                    3 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
-Desktop                  13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+kdata-web                23 hrs 6 mins       █████████████░░░░░░░░░░░░   51.52 % 
+brain                    17 hrs 41 mins      ██████████░░░░░░░░░░░░░░░   39.42 % 
+goeun                    3 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Desktop                  13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
 admin-frontend           4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 💻 Operating System: 
-Mac                      38 hrs 5 mins       █████████████████████░░░░   84.12 % 
-Windows                  7 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
+Mac                      38 hrs 5 mins       █████████████████████░░░░   84.90 % 
+Windows                  6 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.10 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 39 hrs 52 mins (88.05%)
+⏱ AI Coding Time: 39 hrs 22 mins (87.75%)
 
-✍️ 38,050 lines written by AI, 1,533 lines written by hand (96.13% AI-written)
+✍️ 37,644 lines written by AI, 665 lines written by hand (98.26% AI-written)
 
-🔤 49,769,745 Input Tokens, 7,405,726 Output Tokens
+🔤 48,248,122 Input Tokens, 7,281,474 Output Tokens
 
-💵 $773.17 Estimated AI Cost This Week
+💵 $757.50 Estimated AI Cost This Week
 
-🧠 146 AI Sessions, 1159 AI Prompts
+🧠 145 AI Sessions, 1148 AI Prompts
 
-Opus                     37,241 lines        ██████████████████████░░░   86.93 % 
-Sonnet                   5,599 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+Opus                     36,829 lines        ██████████████████████░░░   86.80 % 
+Sonnet                   5,599 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.20 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.13% of written lines came from AI
-📚 Verbose Prompter — average 1,542 characters per prompt
+🤖 AI-Driven — 98.26% of written lines came from AI
+📚 Verbose Prompter — average 1,539 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 7.27% of changed lines were hand-edited
+🚀 High AI Trust — 2.95% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -78,7 +78,7 @@ CSS                      3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 07:43:03 UTC
+ Last Updated on 14/12/2026 08:12:51 UTC
 <!--END_SECTION:waka-->
 
 <!--

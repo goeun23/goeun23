@@ -2,7 +2,7 @@
 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-110%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-119%20hrs%2051%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -20,49 +20,49 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Markdown                 18 hrs 44 mins      ███████████░░░░░░░░░░░░░░   43.43 % 
-TypeScript               18 hrs 9 mins       ███████████░░░░░░░░░░░░░░   42.06 % 
-Other                    2 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
-Python                   1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.98 % 
-JavaScript               44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+TypeScript               18 hrs 41 mins      ███████████░░░░░░░░░░░░░░   43.45 % 
+Markdown                 18 hrs 8 mins       ███████████░░░░░░░░░░░░░░   42.17 % 
+Other                    2 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Python                   1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+Bash                     47 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 
 🔥 Editors: 
-Claude Code              37 hrs 35 mins      ██████████████████████░░░   87.11 % 
-Obsidian                 5 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
+Claude Code              37 hrs 58 mins      ██████████████████████░░░   88.29 % 
+Obsidian                 5 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
 
 🐱‍💻 Projects: 
-kdata-web                26 hrs 41 mins      ███████████████░░░░░░░░░░   61.82 % 
-brain                    13 hrs 1 min        ████████░░░░░░░░░░░░░░░░░   30.19 % 
-goeun                    3 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
-Desktop                  12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
-kdata-mock               5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+kdata-web                27 hrs 3 mins       ████████████████░░░░░░░░░   62.90 % 
+brain                    12 hrs 36 mins      ███████░░░░░░░░░░░░░░░░░░   29.32 % 
+goeun                    2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
+kdata-mock               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
+admin-frontend           4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 💻 Operating System: 
-Mac                      39 hrs 5 mins       ███████████████████████░░   90.57 % 
-Windows                  4 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
+Mac                      39 hrs 3 mins       ███████████████████████░░   90.80 % 
+Windows                  3 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 38 hrs 48 mins (89.9%)
+⏱ AI Coding Time: 39 hrs 4 mins (90.85%)
 
-✍️ 29,289 lines written by AI, 610 lines written by hand (97.96% AI-written)
+✍️ 38,396 lines written by AI, 577 lines written by hand (98.52% AI-written)
 
-🔤 48,432,233 Input Tokens, 7,035,836 Output Tokens
+🔤 51,616,494 Input Tokens, 7,607,440 Output Tokens
 
-💵 $712.21 Estimated AI Cost This Week
+💵 $738.69 Estimated AI Cost This Week
 
-🧠 149 AI Sessions, 1128 AI Prompts
+🧠 150 AI Sessions, 1236 AI Prompts
 
-Opus                     28,469 lines        █████████████████████░░░░   83.06 % 
-Sonnet                   5,808 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.94 % 
+Opus                     37,245 lines        ██████████████████████░░░   86.51 % 
+Sonnet                   5,808 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.96% of written lines came from AI
-📄 Detailed Prompter — average 1,379 characters per prompt
+🤖 AI-Driven — 98.52% of written lines came from AI
+📄 Detailed Prompter — average 1,385 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 2.66% of changed lines were hand-edited
+🚀 High AI Trust — 2.05% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -78,7 +78,7 @@ CSS                      3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 14:21:45 UTC
+ Last Updated on 16/12/2026 08:49:31 UTC
 <!--END_SECTION:waka-->
 
 <!--

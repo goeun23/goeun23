@@ -2,7 +2,7 @@
 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-142%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-142%20hrs%2036%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -20,32 +20,32 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-TypeScript               19 hrs 15 mins      ██████████████░░░░░░░░░░░   54.16 % 
-Markdown                 12 hrs 35 mins      █████████░░░░░░░░░░░░░░░░   35.40 % 
-Python                   1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
-Other                    1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
-Bash                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+TypeScript               19 hrs 15 mins      ██████████████░░░░░░░░░░░   54.54 % 
+Markdown                 12 hrs 20 mins      █████████░░░░░░░░░░░░░░░░   34.96 % 
+Python                   1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+Other                    1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
+Bash                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
 
 🔥 Editors: 
-Claude Code              32 hrs 19 mins      ███████████████████████░░   90.93 % 
-Obsidian                 3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
+Claude Code              32 hrs 19 mins      ███████████████████████░░   91.56 % 
+Obsidian                 2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
 
 🐱‍💻 Projects: 
-kdata-web                25 hrs 20 mins      ██████████████████░░░░░░░   71.28 % 
-brain                    8 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   23.90 % 
-goeun                    1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
-kdata-mock               18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+kdata-web                25 hrs 20 mins      ██████████████████░░░░░░░   71.78 % 
+brain                    8 hrs 15 mins       ██████░░░░░░░░░░░░░░░░░░░   23.37 % 
+goeun                    1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 % 
+kdata-mock               18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
 kdata-recipe-web         7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 
 💻 Operating System: 
-Mac                      31 hrs 42 mins      ██████████████████████░░░   89.20 % 
-Windows                  3 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
+Mac                      31 hrs 42 mins      ██████████████████████░░░   89.81 % 
+Windows                  3 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 38 mins (91.81%)
+⏱ AI Coding Time: 32 hrs 38 mins (92.45%)
 
 ✍️ 29,774 lines written by AI, 260 lines written by hand (99.13% AI-written)
 
@@ -79,7 +79,7 @@ CSS                      3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 22:22:41 UTC
+ Last Updated on 19/12/2026 21:39:28 UTC
 <!--END_SECTION:waka-->
 
 <!--

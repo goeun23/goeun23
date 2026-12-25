@@ -20,44 +20,22 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Other                    5 mins              ███████████████████░░░░░░   74.14 % 
-Markdown                 1 min               ██████░░░░░░░░░░░░░░░░░░░   23.78 % 
-Text                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Claude Code              7 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-kdata-web                4 mins              ██████████████░░░░░░░░░░░   54.52 % 
-brain                    3 mins              ██████████░░░░░░░░░░░░░░░   40.55 % 
-Desktop                  0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
-goeun                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
-pr-menubar               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      7 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 mins (100.0%)
-
-✍️ 28 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 1,204,755 Input Tokens, 40,277 Output Tokens
-
-💵 $21.76 Estimated AI Cost This Week
-
-🧠 6 AI Sessions, 6 AI Prompts
-
-Opus                     107 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,547 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -73,7 +51,7 @@ CSS                      3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 23:13:57 UTC
+ Last Updated on 25/12/2026 23:11:45 UTC
 <!--END_SECTION:waka-->
 
 <!--

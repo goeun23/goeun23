@@ -2,7 +2,7 @@
 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-142%20hrs%2036%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-147%20hrs%203%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -20,48 +20,49 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Other                    2 hrs 25 mins       ██████████████░░░░░░░░░░░   54.20 % 
-TypeScript               1 hr 14 mins        ███████░░░░░░░░░░░░░░░░░░   27.64 % 
-Markdown                 45 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
-Python                   3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Other                    3 hrs 49 mins       █████████████░░░░░░░░░░░░   50.51 % 
+Markdown                 1 hr 42 mins        ██████░░░░░░░░░░░░░░░░░░░   22.56 % 
+TypeScript               1 hr 22 mins        █████░░░░░░░░░░░░░░░░░░░░   18.12 % 
+Python                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+JSON                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 24 mins       █████████████████████████   98.74 % 
-Obsidian                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+Claude Code              7 hrs 12 mins       ████████████████████████░   95.14 % 
+Obsidian                 22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
 
 🐱‍💻 Projects: 
-kdata-web                1 hr 41 mins        █████████░░░░░░░░░░░░░░░░   37.71 % 
-Desktop                  1 hr 24 mins        ████████░░░░░░░░░░░░░░░░░   31.68 % 
-brain                    49 mins             █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
-kiat-kpass-iris          26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
-pr-menubar               5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
+Desktop                  2 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   30.23 % 
+brain                    2 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   29.89 % 
+kdata-web                1 hr 41 mins        ██████░░░░░░░░░░░░░░░░░░░   22.24 % 
+kiat-kpass-iris          1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
+pr-menubar               12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
 
 💻 Operating System: 
-Mac                      4 hrs 28 mins       █████████████████████████   100.00 % 
+Mac                      7 hrs 34 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 26 mins (99.45%)
+⏱ AI Coding Time: 7 hrs 14 mins (95.56%)
 
-✍️ 494 lines written by AI, 29 lines written by hand (94.46% AI-written)
+✍️ 2,415 lines written by AI, 48 lines written by hand (98.05% AI-written)
 
-🔤 5,088,654 Input Tokens, 535,959 Output Tokens
+🔤 7,146,922 Input Tokens, 779,050 Output Tokens
 
-💵 $60.10 Estimated AI Cost This Week
+💵 $79.87 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 173 AI Prompts
+🧠 25 AI Sessions, 258 AI Prompts
 
-Opus                     629 lines           ████████████████████████░   97.98 % 
-Sonnet                   13 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+Opus                     2,574 lines         █████████████████████████   99.50 % 
+Sonnet                   13 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.46% of written lines came from AI
-📄 Detailed Prompter — average 913 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 5.85% of changed lines were hand-edited
+🤖 AI-Driven — 98.05% of written lines came from AI
+📄 Detailed Prompter — average 920 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 2.11% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -77,7 +78,7 @@ CSS                      3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 02:05:40 UTC
+ Last Updated on 29/12/2026 23:56:12 UTC
 <!--END_SECTION:waka-->
 
 <!--

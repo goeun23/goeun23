@@ -2,7 +2,7 @@
 
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-154%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-155%20hrs%2053%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -20,50 +20,50 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Other                    6 hrs 31 mins       ███████████░░░░░░░░░░░░░░   45.19 % 
-Markdown                 4 hrs 31 mins       ████████░░░░░░░░░░░░░░░░░   31.32 % 
-TypeScript               1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
-Python                   41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
-JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
+Other                    6 hrs 33 mins       ███████████░░░░░░░░░░░░░░   45.07 % 
+Markdown                 4 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   31.49 % 
+TypeScript               1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
+Python                   41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
+JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
 
 🔥 Editors: 
-Claude Code              13 hrs 6 mins       ███████████████████████░░   90.70 % 
-Obsidian                 1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
+Claude Code              13 hrs 12 mins      ███████████████████████░░   90.77 % 
+Obsidian                 1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
 
 🐱‍💻 Projects: 
-brain                    5 hrs 29 mins       ██████████░░░░░░░░░░░░░░░   38.05 % 
-Desktop                  2 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   20.70 % 
-kiat-kpass-iris          2 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
-kdata-web                1 hr 41 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
-pr-menubar               59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
+brain                    5 hrs 34 mins       ██████████░░░░░░░░░░░░░░░   38.36 % 
+Desktop                  2 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   20.56 % 
+kiat-kpass-iris          2 hrs 57 mins       █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
+kdata-web                1 hr 41 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
+pr-menubar               59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
 
 💻 Operating System: 
-Mac                      12 hrs 10 mins      █████████████████████░░░░   84.28 % 
-Windows                  2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
+Mac                      12 hrs 16 mins      █████████████████████░░░░   84.39 % 
+Windows                  2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 15 mins (91.72%)
+⏱ AI Coding Time: 13 hrs 21 mins (91.78%)
 
-✍️ 4,458 lines written by AI, 113 lines written by hand (97.53% AI-written)
+✍️ 4,786 lines written by AI, 113 lines written by hand (97.69% AI-written)
 
-🔤 11,682,503 Input Tokens, 1,475,461 Output Tokens
+🔤 12,008,060 Input Tokens, 1,508,933 Output Tokens
 
-💵 $140.08 Estimated AI Cost This Week
+💵 $142.66 Estimated AI Cost This Week
 
-🧠 56 AI Sessions, 426 AI Prompts
+🧠 59 AI Sessions, 429 AI Prompts
 
-Opus                     4,771 lines         █████████████████████████   99.73 % 
-Sonnet                   13 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Opus                     5,099 lines         █████████████████████████   99.75 % 
+Sonnet                   13 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.53% of written lines came from AI
-📄 Detailed Prompter — average 911 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 2.47% of changed lines were hand-edited
+🤖 AI-Driven — 97.69% of written lines came from AI
+📄 Detailed Prompter — average 936 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 2.31% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -79,7 +79,7 @@ CSS                      3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 23:53:12 UTC
+ Last Updated on 02/01/2027 00:02:46 UTC
 <!--END_SECTION:waka-->
 
 <!--
